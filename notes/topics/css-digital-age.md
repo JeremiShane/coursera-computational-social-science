@@ -38,6 +38,17 @@ The founding ideas of the field, drawn from the Week 1 readings, and how they co
 - **Fallibilism and falsification in practice.** Oliver's critique is a popular version of Popper's demand that claims be able to fail. Pre-registration and replication put that into practice, which is why the [tipping-point project](../../projects/quantity-into-quality-tipping-points.md) states its predictions in advance. See [pluralism and fallibilism](pluralism-exit-democracy.md).
 - **Platforms, sorting and pluralism.** Algorithmic recommendation is a sorting mechanism. Whether it produces a good network of fit or echo chambers is the open question about [pluralism and exit](pluralism-exit-democracy.md).
 
+## Machine learning on people (from the additional readings)
+
+See [additional readings](../../readings/additional-ml-personality-insects-ai.md): IBM Personality Insights, machine learning for entomology, and *Do You Trust This Computer?*
+
+- **Quetelet's average man, made personal.** Quetelet described the average person from aggregate tables. Personality APIs claim to describe *you* from your words. Durkheim refused to go from rates to individuals, while these tools start from the individual. At r ≈ 0.33, though, the prediction is closer to a Durkheim-style group tendency than to a portrait of a person.
+- **Insects as a control case.** Wingbeat sensors classify species with up to 99.9% accuracy, because insects don't react to being measured, don't change behaviour for the algorithm, and can't consent. The gap between that and r ≈ 0.33 for personality shows what is distinctive about social data: reactivity, algorithmic confounding and the meaning people give their own words.
+- **Kant and persuasion.** Targeting messages at predicted personality (Kosinski; Cambridge Analytica) uses people's traits to steer them without their knowledge. In Kant's terms, that treats them merely as means and bypasses their autonomy. It also undermines the independent judgment that Rousseau and Condorcet need for the general will.
+- **Freedom and prediction.** If an algorithm can predict your preferences better than your friends can, does that threaten free will? Kant's answer still applies: predictability belongs to the phenomenal, causal view of the self, and moral responsibility belongs to the practical view. The danger is less metaphysical than political: who holds the prediction, and what they do with it.
+- **Superintelligence as the invisible hand turned bad.** Musk's "immortal dictator" fear is the bad hand in its extreme form: optimisation that nobody fully controls, pursuing an objective that doesn't match human welfare. The good-hand / bad-hand question (is the hand in the rules or the agents?) applies to AI design too.
+- **A commercial black box can't be falsified.** IBM's model was closed, then withdrawn. Popper's test and the replication standards in John Oliver's critique can't be applied to a model nobody outside can inspect.
+
 ## Discussion points
 
-See open questions 19–25 in [open questions](../open-questions.md#from-the-course-readings).
+See open questions 19–25 and 32–36 in [open questions](../open-questions.md#from-the-course-readings).

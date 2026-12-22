@@ -143,3 +143,13 @@ Free editions and reference entries are in [links](links.md). Who's who is in [p
 - Salganik, Dodds & Watts, "Experimental Study of Inequality and Unpredictability in an Artificial Cultural Market" (*Science*, 2006).
 - Helen Nissenbaum, *Privacy in Context* (2010): contextual integrity.
 - John Ioannidis, "Why Most Published Research Findings Are False" (*PLoS Medicine*, 2005).
+
+## O. Machine learning on people and AI risk
+
+- H. Andrew Schwartz et al., "Personality, Gender, and Age in the Language of Social Media: The Open-Vocabulary Approach" (*PLoS ONE*, 2013).
+- Michal Kosinski, David Stillwell & Thore Graepel, "Private traits and attributes are predictable from digital records of human behavior" (*PNAS*, 2013).
+- James Pennebaker, *The Secret Life of Pronouns* (2011): what word use reveals.
+- Cathy O'Neil, *Weapons of Math Destruction* (2016): harms of opaque predictive models.
+- Shoshana Zuboff, *The Age of Surveillance Capitalism* (2019): prediction products and behavioural data.
+- Nick Bostrom, *Superintelligence* (2014); Stuart Russell, *Human Compatible* (2019): the AI control problem.
+- Høye et al., "Deep learning and computer vision will transform entomology" (*PNAS*, 2021).

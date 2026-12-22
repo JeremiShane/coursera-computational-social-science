@@ -113,3 +113,19 @@ Who's who across the notes, grouped roughly by role. Works are listed in the [re
 | Arvind Narayanan & Vitaly Shmatikov | Re-identifying the Netflix Prize data (2008) |
 | John Ioannidis | "Why Most Published Research Findings Are False" (2005) |
 | Chris Anderson | "The End of Theory" (*Wired*, 2008) |
+
+## Additional readings: machine learning on people, insects and AI
+
+| Person | Contribution |
+|---|---|
+| Christian Shelton | UC Riverside computer scientist (machine learning); co-developer of the computational entomology programme |
+| Eamonn Keogh | UC Riverside; leads the NICE programme; insect-classifying wireless sensors |
+| Erin Wilson Rankin, Anupama Dahanukar, Daniel Jeske | UC Riverside entomology and statistics faculty in the programme |
+| James Pennebaker | LIWC (Linguistic Inquiry and Word Count): psychology of word use |
+| H. Andrew Schwartz et al. | Open-vocabulary personality prediction from 75,000 Facebook users (2013) |
+| Tal Yarkoni | Personality and word use in bloggers (2010) |
+| Michal Kosinski, David Stillwell, Thore Graepel | Private traits predicted from Facebook likes (2013); Kosinski appears in the documentary |
+| Shalom Schwartz | Theory of basic human values (used in IBM's Values model) |
+| Chris Paine | Director of *Do You Trust This Computer?* (2018) and *Who Killed the Electric Car?* |
+| Elon Musk, Ray Kurzweil, Andrew Ng, Rana el Kaliouby, Hiroshi Ishiguro, Jerry Kaplan, John Markoff, Jonathan Nolan | Interviewees in the documentary |
+| Stephen Hawking (1942–2018) | Warned about superintelligent AI; the documentary is dedicated to him |

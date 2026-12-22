@@ -47,6 +47,7 @@ Notes, reading summaries, project ideas and code from studying **computational s
 ## Course readings
 
 - [Week 1 – Introduction to Computational Social Science](readings/week-01-intro-to-css.md): Salganik (2017), Lazer et al. (2009), Hilbert et al. (2019), Hilbert & López (2011), John Oliver (2016)
+- [Additional readings – machine learning on people, insects and the future of AI](readings/additional-ml-personality-insects-ai.md): IBM Personality Insights, machine learning for entomology (UC Riverside), *Do You Trust This Computer?* (2018)
 
 ## Projects
 

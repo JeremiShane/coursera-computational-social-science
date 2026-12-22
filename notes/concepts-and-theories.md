@@ -99,3 +99,15 @@ Alphabetical. Each entry names the thinker and links to the notes where it comes
 | Ten characteristics of big data | Salganik | Big, always-on, nonreactive; incomplete, inaccessible, nonrepresentative, drifting, algorithmically confounded, dirty, sensitive | [Week 1](../readings/week-01-intro-to-css.md) |
 | Total survey error | Groves et al.; Salganik | Survey error split into representation and measurement errors | [Week 1](../readings/week-01-intro-to-css.md) |
 | Zero variable cost data | Salganik | Digital experiments where each extra participant costs almost nothing | [Week 1](../readings/week-01-intro-to-css.md) |
+
+## Concepts from the additional readings
+
+| Concept | Source | Meaning | Notes |
+|---|---|---|---|
+| Big Five (OCEAN) | McCrae & Costa; Goldberg | Openness, conscientiousness, extraversion, agreeableness, neuroticism (emotional range) | [additional](../readings/additional-ml-personality-insects-ai.md) |
+| Closed vs. open vocabulary | Pennebaker (LIWC); Schwartz et al. (2013) | Counting words in fixed psychological categories vs. letting the data choose the features | [additional](../readings/additional-ml-personality-insects-ai.md) |
+| Computational entomology | Keogh, Shelton et al. (UCR) | Sensors, big data and machine learning applied to insects | [additional](../readings/additional-ml-personality-insects-ai.md) |
+| Psychographic targeting | Kosinski et al.; Cambridge Analytica | Tailoring messages to predicted personality | [CSS](topics/css-digital-age.md#machine-learning-on-people-from-the-additional-readings) |
+| Schwartz's basic values | Shalom Schwartz | Universal value types (e.g., self-transcendence, conservation, openness to change, self-enhancement) | [additional](../readings/additional-ml-personality-insects-ai.md) |
+| Superintelligence | Bostrom; Hawking; Musk | AI that surpasses human intelligence across domains; the control problem | [additional](../readings/additional-ml-personality-insects-ai.md) |
+| Word embeddings (GloVe) | Pennington, Socher & Manning (2014) | Words represented as vectors learned from co-occurrence, so similar words sit close together | [additional](../readings/additional-ml-personality-insects-ai.md) |
