@@ -41,3 +41,12 @@ Questions to keep working on, roughly in the order they came up. Each links to t
 23. Is "the end of theory" possible, or does every dataset already embed theory in what it records and how it classifies?
 24. When respect for persons (Kantian) and beneficence (consequentialist) conflict, as in the Emotional Contagion study, which should win, and who decides?
 25. Social influence made MusicLab outcomes less predictable. Does that mean collective outcomes in connected societies are inherently less predictable than Durkheim's stable rates suggest?
+
+## Data collection and platforms
+
+26. If a scraper only collects what a signed-out browser in one country sees, whose YouTube is in the dataset? Is there a "neutral" view at all? ([scraping](topics/web-scraping-platform-data.md))
+27. Recommendations change within seconds. Is a single scrape evidence of anything, or only many repeated snapshots, as with Durkheim's rates?
+28. Do YouTube's recommendations build echo chambers or a network of fit, and does that depend on the channel, the viewer or the location? (open question 7; [project](../projects/youtube-recommendation-networks.md))
+29. When a platform's terms restrict scraping but its API leaves out the data that matters (recommendations), what is the researcher's obligation, and who should decide?
+30. When videos are reposted under another channel (Stories/Seeker), what is the unit of analysis: the video, the channel that posts it, or the one that made it?
+31. Should researchers study the algorithm by simulating users (sock-puppet profiles), and does that differ ethically from studying real users' traces?

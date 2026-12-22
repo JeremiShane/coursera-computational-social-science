@@ -31,3 +31,11 @@ A one-page synthesis across the topics. Details are in [topics/](topics/), the [
 19. **Social influence breaks independence.** In MusicLab, seeing others' choices made success more unequal and less predictable. That is the same condition the Condorcet jury theorem and the wisdom of crowds depend on.
 20. **Bad incentives produce false findings.** Publication bias, p-hacking and lack of replication (John Oliver) get worse with big data, where spurious significance is cheap. The remedies are pre-registration, replication, open data and models that state in advance what would show them wrong (Popper).
 21. **Research ethics combines Kant and consequences.** Respect for persons is Kantian, and beneficence is consequentialist. Salganik argues researchers need both, and must decide under uncertainty.
+
+## From the labs
+
+22. **If you can copy-paste it, you can scrape it.** A scraper automates what you could do by hand, so doing a few rows by hand first is how you design the dataset ([scraping](topics/web-scraping-platform-data.md)).
+23. **The instrument shapes the data.** The browser profile, sign-in, ad blockers and apparent location all change what a platform shows. Record them, as you would calibrate a measuring device.
+24. **Every scrape is a dated snapshot.** Recommendations change within seconds, and scrapers break when platforms redesign. Date the data and keep the setup reproducible ([scraper guide](../code/data-collection/youtube-web-scraper.md)).
+25. **Structure decides what pairs with what.** A dataset's rows come from how selectors are nested: group fields inside a container, or titles and links won't line up.
+26. **APIs and pages hold different data.** The official API is stable but narrower (no recommendations); scraping reaches what users see but breaks easily. That gap is Lazer's power asymmetry in practice.

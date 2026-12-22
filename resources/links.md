@@ -80,6 +80,16 @@ Free, public resources. Book-length modern works without free editions are in th
 - Open Science Collaboration (2015), [Estimating the reproducibility of psychological science](https://doi.org/10.1126/science.aac4716)
 - [OSF Registries](https://osf.io/registries): pre-registration
 
+## Web scraping and platform data
+
+- Hilbert (2014), [Big Data requires Big Visions for Big Change](https://www.youtube.com/watch?v=UXef6yfJZAI) (TEDxUCL)
+- [Web Scraper](https://webscraper.io/) (Chrome extension) · [documentation](https://webscraper.io/documentation) · [selectors](https://webscraper.io/documentation/selectors) · [Advanced Sitemap Builder](https://webscraper.io/documentation/advanced-sitemap-builder) · [selecting elements](https://webscraper.io/documentation/sitemaps/selecting-elements) · [listing and detail pages](https://webscraper.io/documentation/guides/scrape-listing-and-detail-pages) · [import and export sitemaps](https://webscraper.io/documentation/local-scraping/import-export-sitemaps)
+- Web Scraper blog, [Sitemap Wizard update](https://webscraper.io/blog/sitemap-wizard-update) (Aug 2025: Multiple option moved to Element selectors)
+- [YouTube Data API](https://developers.google.com/youtube/v3) (official metadata; no related-videos endpoint)
+- [Playwright for Python](https://playwright.dev/python/) (browser automation)
+- [Browserflow](https://browserflow.app/) (alternative no-code scraper suggested in the course guide)
+- Lab channels: [National Geographic](https://www.youtube.com/@NatGeo/videos) · [Stories / Six-min Story Archive](https://www.youtube.com/channel/UCJsSEDFFnMFvW9JWU6XUn0Q) · [The Young Turks](https://www.youtube.com/@TheYoungTurks/videos)
+
 ## Mass collaboration projects
 
 - [Zooniverse](https://www.zooniverse.org/) (home of Galaxy Zoo) · [Foldit](https://fold.it/) · [eBird](https://ebird.org/)

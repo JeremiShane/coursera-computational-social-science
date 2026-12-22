@@ -7,3 +7,5 @@ scikit-learn
 requests
 beautifulsoup4
 mesa
+playwright
+google-api-python-client

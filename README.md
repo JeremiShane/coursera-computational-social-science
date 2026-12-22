@@ -1,6 +1,6 @@
 # Computational Social Science (Coursera)
 
-Notes, reading summaries, project ideas and code from studying **computational social science**. The notes connect the course to philosophy and social theory: Kant, Rousseau, Adam Smith, Durkheim and Marx, and what they say about free will, social regularity, emergent order and tipping points. They also connect these thinkers to the field's founding readings on digital data, ethics and replication.
+Notes, reading summaries, project ideas and code from studying **computational social science**. The notes connect the course to philosophy and social theory: Kant, Rousseau, Adam Smith, Durkheim and Marx, and what they say about free will, social regularity, emergent order and tipping points. They also connect these thinkers to the field's founding readings on digital data, ethics and replication, and to hands-on data collection from platforms like YouTube.
 
 **The thread through everything:** how individual freedom relates to social regularity, and when uncoordinated individual choices add up to good or bad collective outcomes.
 
@@ -41,6 +41,7 @@ Notes, reading summaries, project ideas and code from studying **computational s
 | [Adam Smith and the invisible hand](notes/topics/adam-smith-invisible-hand.md) | Three uses of the phrase, impartial spectator, good hand vs. bad hand |
 | [Rousseau](notes/topics/rousseau-social-contract.md) | General will, *amour-propre*, Condorcet jury theorem |
 | [Computational social science in the digital age](notes/topics/css-digital-age.md) | Readymades vs. custommades, ten characteristics of big data, the world's information capacity, obstacles and ethics, replication; links to Quetelet, Durkheim, Condorcet and Popper |
+| [Web scraping and platform data](notes/topics/web-scraping-platform-data.md) | Copy-paste rule, sitemaps and selectors, page → link → detail, snapshots, personalization and location, scraping vs. APIs; recommendation as sorting |
 | [Marx and Engels: quantity into quality](notes/topics/marx-quantity-into-quality.md) | Three laws of dialectics, dialectics vs. "metaphysics", Hegel's nodal line, minimum size of capital, threshold models |
 
 ## Course readings
@@ -54,6 +55,7 @@ Notes, reading summaries, project ideas and code from studying **computational s
 - [Good hand, bad hand: same agents, different rules](projects/good-hand-bad-hand.md)
 - [Rousseau meets Condorcet](projects/rousseau-meets-condorcet.md)
 - [Quantity into quality: can we see the tipping point coming?](projects/quantity-into-quality-tipping-points.md)
+- [YouTube recommendation networks](projects/youtube-recommendation-networks.md)
 - [Smaller modelling ideas](projects/README.md#smaller-modelling-ideas)
 
 ## Resources
@@ -63,3 +65,4 @@ Notes, reading summaries, project ideas and code from studying **computational s
 - [Reading list](resources/reading-list.md)
 - [Public links](resources/links.md)
 - [Code setup](code/README.md)
+- [YouTube scraper guide](code/data-collection/youtube-web-scraper.md) (Web Scraper extension, current YouTube layout)
