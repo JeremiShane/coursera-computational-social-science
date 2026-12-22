@@ -107,6 +107,9 @@ Free editions and reference entries are in [links](links.md). Who's who is in [p
 - Christopher Bertram, *Rousseau and the Social Contract* (2004): the general will.
 - Ernst Cassirer, *Rousseau, Kant, Goethe* (1945): the Rousseau–Kant connection.
 - Bernard Grofman & Scott Feld, "Rousseau's General Will: A Condorcetian Perspective" (*American Political Science Review*, 1988).
+- David Estlund, Jeremy Waldron, Bernard Grofman & Scott Feld, "Democratic Theory and the Public Interest: Condorcet and Rousseau Revisited" (*APSR*, 1989): the critique and reply.
+- Krishna Ladha, "The Condorcet Jury Theorem, Free Speech, and Correlated Votes" (*American Journal of Political Science*, 1992): what happens when votes aren't independent.
+- Lorenz, Rauhut, Schweitzer & Helbing, "How Social Influence Can Undermine the Wisdom of Crowd Effect" (*PNAS*, 2011).
 
 ## L. Democracy, polarization and backsliding
 

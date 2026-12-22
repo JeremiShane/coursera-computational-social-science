@@ -48,6 +48,11 @@ Free, public resources. Book-length modern works without free editions are in th
 - Hilbert & López (2011), [The World's Technological Capacity…](http://www.martinhilbert.net/WorldInfoCapacity.html)
 - John Oliver (2016), [Scientific Studies](https://www.youtube.com/watch?v=0Rnq1NpHdmw)
 
+## Papers
+
+- Grofman & Feld (1988), [Rousseau's General Will: A Condorcetian Perspective](https://www.cambridge.org/core/journals/american-political-science-review/article/rousseaus-general-will-a-condorcetian-perspective/00CF19EDB87251490BB189C8370C5242) (*APSR*; abstract free, full text may need access)
+- Estlund, Waldron, Grofman & Feld (1989), [Democratic Theory and the Public Interest: Condorcet and Rousseau Revisited](https://ideas.repec.org/a/cup/apsrev/v83y1989i04p1317-1340_08.html) (abstract and links)
+
 ## Datasets
 
 - [V-Dem (Varieties of Democracy)](https://www.v-dem.net/): democracy, polarization and party data (includes V-Party)

@@ -57,6 +57,8 @@ Who's who across the notes, grouped roughly by role. Works are listed in the [re
 | Joshua Epstein & Robert Axtell | Generative social science; Sugarscape |
 | Tim Roughgarden & Éva Tardos | Price of anarchy in selfish routing |
 | Bernard Grofman & Scott Feld | General will as a Condorcet problem (1988) |
+| David Estlund, Jeremy Waldron | Critics of the Condorcetian reading of Rousseau (1989); epistemic democracy |
+| Krishna Ladha | Jury theorem with correlated votes (1992) |
 | W.S. Robinson, Hanan Selvin | Ecological fallacy and critique of Durkheim |
 | Jack Douglas | Suicide statistics as social constructions |
 | Peter Bearman; Bernice Pescosolido & Sharon Georgianna | Network readings of Durkheim |
