@@ -64,6 +64,10 @@ Who's who across the notes, grouped roughly by role. Works are listed in the [re
 | Damon Centola, Cristina Bicchieri | Norm change, tipping points, social norms |
 | Joshua Epstein & Robert Axtell | Generative social science; Sugarscape |
 | Tim Roughgarden & Éva Tardos | Price of anarchy in selfish routing |
+| Elias Koutsoupias & Christos Papadimitriou | Introduced the price of anarchy (1999) |
+| Dietrich Braess | Braess's paradox (1968): adding a road can slow everyone down |
+| Garrett Hardin (1915–2003) | "The Tragedy of the Commons" (*Science*, 1968) |
+| Kenneth Arrow & Gérard Debreu | Formalized the conditions for the First Welfare Theorem |
 | Bernard Grofman & Scott Feld | General will as a Condorcet problem (1988) |
 | David Estlund, Jeremy Waldron | Critics of the Condorcetian reading of Rousseau (1989); epistemic democracy |
 | Krishna Ladha | Jury theorem with correlated votes (1992) |

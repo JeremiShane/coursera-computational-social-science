@@ -21,15 +21,18 @@ Questions to keep working on, roughly in the order they came up. Each links to t
 
 10. If aggregate behaviour is predictable but individual acts are not (Durkheim), does that threaten free will, or does it show that freedom and statistical law work at different levels? ([Durkheim](topics/durkheim-suicide-rates.md))
 11. Under what institutional conditions do decentralized, self-interested choices add up to good outcomes (Smith's invisible hand), and when do they add up to bad ones (commons, segregation, collusion)? ([Smith](topics/adam-smith-invisible-hand.md))
+12. Is the good hand in the market's rules or in people's rationality (Gode & Sunder)? What result would show otherwise? ([project](../projects/good-hand-bad-hand.md))
+13. In governing a commons, do moral sentiments (approval, reputation) and formal institutions (Ostrom's monitoring and sanctions) reinforce each other, or does one crowd out the other?
+14. When efficiency and fairness diverge, which should count as the "good" hand?
 
 ## Dialectics, thresholds and tipping points
 
-12. Is the transformation of quantity into quality a law, a heuristic or a vocabulary? What would count as evidence *against* it? ([Marx](topics/marx-quantity-into-quality.md))
-13. Can tipping points in social systems be predicted *before* they happen (early-warning signals), or only recognized afterwards, as Popper charged? ([project](../projects/quantity-into-quality-tipping-points.md))
-14. Do the same dialectical patterns hold in nature and in society (Engels), or only in society and history (Lukács)?
-15. Are Durkheim's anomie after shocks, commons collapse and the loss of voter independence all threshold effects of one kind?
+15. Is the transformation of quantity into quality a law, a heuristic or a vocabulary? What would count as evidence *against* it? ([Marx](topics/marx-quantity-into-quality.md))
+16. Can tipping points in social systems be predicted *before* they happen (early-warning signals), or only recognized afterwards, as Popper charged? ([project](../projects/quantity-into-quality-tipping-points.md))
+17. Do the same dialectical patterns hold in nature and in society (Engels), or only in society and history (Lukács)?
+18. Are Durkheim's anomie after shocks, commons collapse and the loss of voter independence all threshold effects of one kind?
 
 ## From the course readings
 
-16. When big data is nonrepresentative, drifting and algorithmically confounded, what can it still tell us, and what must we combine it with? ([Week 1](../readings/week-01-intro-to-css.md))
-17. How do we keep academic CSS from becoming the poor relation of private CSS inside platforms, given that companies control the data?
+19. When big data is nonrepresentative, drifting and algorithmically confounded, what can it still tell us, and what must we combine it with? ([Week 1](../readings/week-01-intro-to-css.md))
+20. How do we keep academic CSS from becoming the poor relation of private CSS inside platforms, given that companies control the data?

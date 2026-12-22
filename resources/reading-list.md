@@ -95,6 +95,8 @@ Free editions and reference entries are in [links](links.md). Who's who is in [p
 - Gode & Sunder, "Allocative Efficiency of Markets with Zero-Intelligence Traders" (*Journal of Political Economy*, 1993).
 - Vernon Smith, "An Experimental Study of Competitive Market Behavior" (*Journal of Political Economy*, 1962).
 - Roughgarden & Tardos, "How Bad Is Selfish Routing?" (2002).
+- Garrett Hardin, "The Tragedy of the Commons" (*Science*, 1968): the classic statement, to read alongside Ostrom's reply.
+- Elinor Ostrom, "Beyond Markets and States: Polycentric Governance of Complex Economic Systems" (Nobel lecture, 2009; *American Economic Review*, 2010).
 
 ## K. Rousseau
 

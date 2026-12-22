@@ -11,6 +11,7 @@ Free, public resources. Book-length modern works without free editions are in th
 - Rousseau, [*The Social Contract & Discourses*](https://www.gutenberg.org/ebooks/46333) (includes the *Discourse on Inequality*)
 - Smith, [*The Theory of Moral Sentiments*](https://www.gutenberg.org/ebooks/67363)
 - Smith, [*The Wealth of Nations*](https://www.gutenberg.org/ebooks/3300)
+- Mandeville, [*The Fable of the Bees; or, Private Vices, Public Benefits*](https://www.gutenberg.org/ebooks/57260)
 - Hobbes, [*Leviathan*](https://www.gutenberg.org/ebooks/3207)
 - Hume, [*A Treatise of Human Nature*](https://www.gutenberg.org/ebooks/4705)
 
@@ -46,6 +47,8 @@ Free, public resources. Book-length modern works without free editions are in th
 - [Schelling's model of segregation](https://en.wikipedia.org/wiki/Schelling%27s_model_of_segregation)
 - [Tragedy of the commons](https://en.wikipedia.org/wiki/Tragedy_of_the_commons) · [Elinor Ostrom](https://en.wikipedia.org/wiki/Elinor_Ostrom)
 - [Braess's paradox](https://en.wikipedia.org/wiki/Braess%27s_paradox) · [Price of anarchy](https://en.wikipedia.org/wiki/Price_of_anarchy)
+- [Fundamental theorems of welfare economics](https://en.wikipedia.org/wiki/Fundamental_theorems_of_welfare_economics) · [Double auction](https://en.wikipedia.org/wiki/Double_auction) · [Zero-intelligence trader](https://en.wikipedia.org/wiki/Zero-intelligence_trader)
+- [*The Fable of the Bees*](https://en.wikipedia.org/wiki/The_Fable_of_the_Bees)
 - [Condorcet's jury theorem](https://en.wikipedia.org/wiki/Condorcet%27s_jury_theorem)
 - [Dialectical materialism](https://en.wikipedia.org/wiki/Dialectical_materialism) · [Threshold model](https://en.wikipedia.org/wiki/Threshold_model)
 
@@ -61,6 +64,14 @@ Free, public resources. Book-length modern works without free editions are in th
 
 - Grofman & Feld (1988), [Rousseau's General Will: A Condorcetian Perspective](https://www.cambridge.org/core/journals/american-political-science-review/article/rousseaus-general-will-a-condorcetian-perspective/00CF19EDB87251490BB189C8370C5242) (*APSR*; abstract free, full text may need access)
 - Estlund, Waldron, Grofman & Feld (1989), [Democratic Theory and the Public Interest: Condorcet and Rousseau Revisited](https://ideas.repec.org/a/cup/apsrev/v83y1989i04p1317-1340_08.html) (abstract and links)
+
+## Markets, commons and emergent order
+
+- Hayek (1945), [The Use of Knowledge in Society](https://www.econlib.org/library/Essays/hykKnw.html) (free full text, Library of Economics and Liberty)
+- Hardin (1968), [The Tragedy of the Commons](https://www.jstor.org/stable/1724745) (*Science*; JSTOR record)
+- Ostrom (2009), [Beyond Markets and States: Polycentric Governance of Complex Economic Systems](https://www.nobelprize.org/prizes/economic-sciences/2009/ostrom/lecture/) (Nobel lecture, free PDF and slides)
+- Gode & Sunder (1993), [Allocative Efficiency of Markets with Zero-Intelligence Traders](https://econpapers.repec.org/RePEc:ucp:jpolec:v:101:y:1993:i:1:p:119-37) (*JPE*; abstract)
+- [Zero-Intelligence Trading in Markets](https://serc.carleton.edu/sp/library/simulations/examples/36300.html): classroom simulation and lab based on Gode & Sunder
 
 ## Datasets
 
