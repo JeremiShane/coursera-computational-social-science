@@ -14,6 +14,13 @@ Free, public resources. Book-length modern works without free editions are in th
 - Hobbes, [*Leviathan*](https://www.gutenberg.org/ebooks/3207)
 - Hume, [*A Treatise of Human Nature*](https://www.gutenberg.org/ebooks/4705)
 
+## Marx and Engels (Marxists Internet Archive)
+
+- Marx, [*Capital*, Vol. 1, ch. 11: Rate and Mass of Surplus-Value](https://www.marxists.org/archive/marx/works/1867-c1/ch11.htm)
+- Marx, [letter to Engels, 22 June 1867](https://www.marxists.org/archive/marx/works/1867/letters/67_06_22.htm)
+- Engels, [*Dialectics of Nature*, ch. 2: Dialectics](https://www.marxists.org/archive/marx/works/1883/don/ch02.htm) (the three laws)
+- Engels, [*Anti-Dühring*](https://www.marxists.org/archive/marx/works/1877/anti-duhring/)
+
 ## Stanford Encyclopedia of Philosophy
 
 - [Kant's Moral Philosophy](https://plato.stanford.edu/entries/kant-moral/)
@@ -25,6 +32,7 @@ Free, public resources. Book-length modern works without free editions are in th
 - [Value Pluralism](https://plato.stanford.edu/entries/value-pluralism/)
 - [Jury Theorems](https://plato.stanford.edu/entries/jury-theorems/)
 - [Emergent Properties](https://plato.stanford.edu/entries/properties-emergent/)
+- [Karl Marx](https://plato.stanford.edu/entries/marx/) · [Hegel's Dialectics](https://plato.stanford.edu/entries/hegel-dialectics/)
 
 ## Wikipedia overviews
 
@@ -39,6 +47,7 @@ Free, public resources. Book-length modern works without free editions are in th
 - [Tragedy of the commons](https://en.wikipedia.org/wiki/Tragedy_of_the_commons) · [Elinor Ostrom](https://en.wikipedia.org/wiki/Elinor_Ostrom)
 - [Braess's paradox](https://en.wikipedia.org/wiki/Braess%27s_paradox) · [Price of anarchy](https://en.wikipedia.org/wiki/Price_of_anarchy)
 - [Condorcet's jury theorem](https://en.wikipedia.org/wiki/Condorcet%27s_jury_theorem)
+- [Dialectical materialism](https://en.wikipedia.org/wiki/Dialectical_materialism) · [Threshold model](https://en.wikipedia.org/wiki/Threshold_model)
 
 ## Course readings (Week 1)
 

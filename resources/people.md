@@ -13,8 +13,11 @@ Who's who across the notes, grouped roughly by role. Works are listed in the [re
 | Adam Smith | 1723–1790 | Impartial spectator; invisible hand; limits of markets ([notes](../notes/topics/adam-smith-invisible-hand.md)) |
 | Immanuel Kant | 1724–1804 | Free will, autonomy, *Perpetual Peace*, unsocial sociability ([notes](../notes/topics/kant-free-will.md)) |
 | Marquis de Condorcet | 1743–1794 | Jury theorem on majority accuracy |
+| G.W.F. Hegel | 1770–1831 | Dialectics; the nodal line of measure, source of the quantity-into-quality idea ([notes](../notes/topics/marx-quantity-into-quality.md)) |
 | Adolphe Quetelet | 1796–1874 | "Average man"; social statistics |
 | Henry Thomas Buckle | 1821–1862 | Statistical fatalism in *History of Civilization in England* |
+| Karl Marx | 1818–1883 | Used the quantity-into-quality law in *Capital* (minimum size of capital) ([notes](../notes/topics/marx-quantity-into-quality.md)) |
+| Friedrich Engels | 1820–1895 | Formulated the three laws of dialectics (*Anti-Dühring*, *Dialectics of Nature*) ([notes](../notes/topics/marx-quantity-into-quality.md)) |
 | Gabriel Tarde | 1843–1904 | Imitation as a social force; Durkheim's rival |
 | Friedrich Nietzsche | 1844–1900 | Genealogy of morality |
 | Émile Durkheim | 1858–1917 | Social facts; suicide rates; integration and regulation ([notes](../notes/topics/durkheim-suicide-rates.md)) |
@@ -24,6 +27,8 @@ Who's who across the notes, grouped roughly by role. Works are listed in the [re
 
 | Person | Contribution in these notes |
 |---|---|
+| Georg Lukács (1885–1971) | Limited dialectics to society and history (*History and Class Consciousness*, 1923) |
+| Karl Popper (1902–1994) | "What Is Dialectic?" (1940): dialectical laws as unfalsifiable |
 | Isaiah Berlin (1909–1997) | Two concepts of liberty; value pluralism; warning about "forced to be free" |
 | Albert O. Hirschman (1915–2012) | *Exit, Voice, and Loyalty* |
 | J.L. Mackie (1917–1981) | Error theory; moral skepticism |
@@ -48,6 +53,9 @@ Who's who across the notes, grouped roughly by role. Works are listed in the [re
 | Paul Samuelson (1915–2009) | Popularized the modern invisible-hand reading |
 | Friedrich Hayek (1899–1992) | Prices as information; spontaneous order |
 | Thomas Schelling (1921–2016) | Segregation model; micromotives and macrobehaviour |
+| Mark Granovetter | Threshold models of collective behaviour (1978) |
+| Duncan Watts | Global cascades on networks (2002) |
+| Marten Scheffer et al. | Early-warning signals for critical transitions (2009) |
 | Elinor Ostrom (1933–2012) | Community governance of commons |
 | Vernon Smith | Experimental markets (1962) |
 | Dhananjay Gode & Shyam Sunder | Zero-intelligence traders (1993) |

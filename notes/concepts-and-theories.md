@@ -14,6 +14,9 @@ Alphabetical. Each entry names the thinker and links to the notes where it comes
 | Condorcet jury theorem | Condorcet; Grofman & Feld | Independent voters each more likely right than wrong produce a near-certainly correct majority | [Rousseau](topics/rousseau-social-contract.md) |
 | Contextual integrity | Nissenbaum; Salganik | Privacy judged by whether an information flow fits its context's norms | [Week 1](../readings/week-01-intro-to-css.md) |
 | Cosmopolitan right of hospitality | Kant | Right not to be treated with hostility when visiting; not a right of residence | [Kant](topics/kant-free-will.md) |
+| Critical slowing down / early-warning signals | Scheffer et al. | A system nearing a tipping point recovers more slowly from small shocks, with rising variance and autocorrelation | [project](../projects/quantity-into-quality-tipping-points.md) |
+| Dialectical materialism (*diamat*) | Engels; Soviet Marxism | Dialectics applied to nature and history as official doctrine | [Marx](topics/marx-quantity-into-quality.md) |
+| Dialectics vs. "metaphysics" | Hegel; Engels | Thinking in processes, tensions and transformations vs. treating things as fixed, separate and either/or | [Marx](topics/marx-quantity-into-quality.md) |
 | Dialogical vs. monological reasoning | Habermas vs. Kant | Norms tested by discussion among all affected vs. by one reasoner alone | [positions](positions.md) |
 | Ecological fallacy | Robinson; Selvin | Inferring individual-level relationships from group-level data | [Durkheim](topics/durkheim-suicide-rates.md) |
 | Emergence | — | Macro patterns arising from micro interactions that no one intended | [key learnings](key-learnings.md) |
@@ -27,7 +30,10 @@ Alphabetical. Each entry names the thinker and links to the notes where it comes
 | Impartial spectator | Smith | An imagined fair observer through whom conscience is formed socially | [Smith](topics/adam-smith-invisible-hand.md) |
 | Integration and regulation | Durkheim | Strength of social ties and strength of norms; the two variables behind suicide types | [Durkheim](topics/durkheim-suicide-rates.md) |
 | Invisible hand | Smith | Self-interested action unintentionally serving others; used only three times by Smith | [Smith](topics/adam-smith-invisible-hand.md) |
+| Minimum size of capital | Marx | A sum of money becomes capital only above the size needed to employ others and live off their surplus labour | [Marx](topics/marx-quantity-into-quality.md) |
+| Negation of the negation | Hegel; Engels | Development through stages that cancel and transform earlier ones (third law of dialectics) | [Marx](topics/marx-quantity-into-quality.md) |
 | Negative vs. positive freedom | Kant; Berlin | Freedom from interference vs. self-mastery / self-legislation | [Kant](topics/kant-free-will.md) |
+| Nodal line of measure | Hegel | Gradual change within a range, punctuated by jumps into a different kind of thing | [Marx](topics/marx-quantity-into-quality.md) |
 | Non-intervention principle | Kant | No state may forcibly interfere in another's constitution | [Kant](topics/kant-free-will.md) |
 | Pernicious polarization | McCoy & Somer | Polarization that splits society into two hostile camps | [pluralism](topics/pluralism-exit-democracy.md) |
 | Phenomena vs. noumena | Kant | Things as they appear (causally determined) vs. things in themselves | [Kant](topics/kant-free-will.md) |
@@ -37,10 +43,14 @@ Alphabetical. Each entry names the thinker and links to the notes where it comes
 | Schelling segregation | Schelling | Mild neighbourhood preferences produce strong segregation | [Smith](topics/adam-smith-invisible-hand.md) |
 | Social fact | Durkheim | A group-level reality, external to and constraining individuals | [Durkheim](topics/durkheim-suicide-rates.md) |
 | Statistical fatalism | Quetelet, Buckle | 19th-century claim that statistical regularities limit free will | [Durkheim](topics/durkheim-suicide-rates.md) |
+| Three laws of dialectics | Engels | Quantity into quality; interpenetration of opposites; negation of the negation | [Marx](topics/marx-quantity-into-quality.md) |
 | Third Antinomy | Kant | Freedom vs. natural causation, both seemingly provable | [Kant](topics/kant-free-will.md) |
+| Threshold model | Granovetter | Each person acts once enough others have; small changes in thresholds can flip outcomes to a full cascade | [Marx](topics/marx-quantity-into-quality.md) |
 | Tiebout model | Tiebout | People "vote with their feet" by choosing communities | [pluralism](topics/pluralism-exit-democracy.md) |
+| Transformation of quantity into quality | Hegel; Engels; Marx | Beyond a certain point, change in amount becomes change in kind (first law of dialectics) | [Marx](topics/marx-quantity-into-quality.md) |
 | Tragedy of the commons | Hardin; Ostrom | Shared resources overused when costs fall on others; Ostrom showed communities can govern them | [Smith](topics/adam-smith-invisible-hand.md) |
 | Transcendental idealism | Kant | Space, time and causality structure appearances, not things in themselves | [Kant](topics/kant-free-will.md) |
+| Unity (interpenetration) of opposites | Hegel; Engels | Opposing tendencies within a thing drive its change (second law of dialectics) | [Marx](topics/marx-quantity-into-quality.md) |
 | Unsocial sociability | Kant | Rivalry and conflict develop human capacities unintentionally | [Kant](topics/kant-free-will.md) |
 | Value pluralism | Berlin | Genuine values can conflict without a single ranking | [pluralism](topics/pluralism-exit-democracy.md) |
 | Wille vs. Willkür | Kant | Practical reason (source of law) vs. the power of choice | [Kant](topics/kant-free-will.md) |
