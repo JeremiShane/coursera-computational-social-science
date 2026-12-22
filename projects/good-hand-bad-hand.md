@@ -46,6 +46,20 @@ Python with Mesa and NetworkX.
 - Avoid circularity (as with the Durkheim model): a commons built to collapse proves nothing. Keep regrowth rates and payoffs realistic and let outcomes emerge.
 - Make "institutions" concrete: each must be a specific rule (who can trade, what is observed, what is punished), not a label.
 
+## Getting started
+
+- **First build:** the commons setting with the externality dial (experiment 2). It is the smallest model that can show a tipping point.
+- **Market baseline:** reproduce Gode & Sunder's zero-intelligence result before adding learning agents. The [SERC zero-intelligence trading lab](https://serc.carleton.edu/sp/library/simulations/examples/36300.html) is a ready-made teaching version.
+- **Sorting:** NetLogo's models library has a Segregation model to compare against. Port it to Mesa so all three settings share one agent class.
+- Code goes in [`../code/simulation/`](../code/README.md).
+
+## Related notes and projects
+
+- [Quantity into quality](quantity-into-quality-tipping-points.md): the externality dial is a threshold experiment, so the same early-warning signals (rising variance and autocorrelation) apply.
+- [Rousseau meets Condorcet](rousseau-meets-condorcet.md): collusion among sellers is a market version of faction among voters.
+- [Smaller ideas: Schelling + exit/voice](README.md#smaller-modelling-ideas): overlaps with experiment 5.
+- [Durkheim's stable rates](durkheim-stable-rates.md): same warning against circular models.
+
 ## Starting readings
 
-Gode & Sunder, "Allocative Efficiency of Markets with Zero-Intelligence Traders" (*Journal of Political Economy*, 1993); Vernon Smith, "An Experimental Study of Competitive Market Behavior" (*JPE*, 1962); Ostrom, *Governing the Commons* (1990); Schelling, *Micromotives and Macrobehavior* (1978); Roughgarden & Tardos, "How Bad Is Selfish Routing?" (2002), plus Braess's paradox; Epstein & Axtell, *Growing Artificial Societies* (1996), the Sugarscape model with emergent trade.
+Gode & Sunder, "Allocative Efficiency of Markets with Zero-Intelligence Traders" (*Journal of Political Economy*, 1993); Vernon Smith, "An Experimental Study of Competitive Market Behavior" (*JPE*, 1962); Ostrom, *Governing the Commons* (1990); Schelling, *Micromotives and Macrobehavior* (1978); Roughgarden & Tardos, "How Bad Is Selfish Routing?" (2002), plus Braess's paradox; Epstein & Axtell, *Growing Artificial Societies* (1996), the Sugarscape model with emergent trade; Hardin, "The Tragedy of the Commons" (*Science*, 1968); Ostrom, Nobel lecture "Beyond Markets and States" (2009).
