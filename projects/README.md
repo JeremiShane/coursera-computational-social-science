@@ -12,5 +12,7 @@
 
 - **Schelling sorting + Hirschman exit/voice:** when do agents leave vs. stay and push for change, and what does that do to diversity and norm change across the network?
 - **Axelrod-style culture model with universal "floor" rules:** how do minimum shared constraints affect stable pluralism?
+- **p-hacking with big data (new, from the Week 1 readings):** simulate datasets with no true effects, many variables and growing sample sizes. Measure how often flexible analysis finds "significant" results, and how much pre-registration and holdout replication reduce it. A small, quick project that builds habits for the larger ones.
+- **MusicLab meets Condorcet (new, from the Week 1 readings):** replicate MusicLab's social-influence result in an agent-based model. Then vary network structure and how visible others' choices are, measuring inequality, unpredictability and crowd accuracy together. Could become a module of the [Rousseau–Condorcet project](rousseau-meets-condorcet.md).
 
 Code for these projects goes in [`../code/simulation/`](../code/README.md).

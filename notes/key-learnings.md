@@ -1,6 +1,6 @@
 # Key learnings
 
-A one-page synthesis across the topics. Details are in [topics/](topics/) and the [Week 1 readings](../readings/week-01-intro-to-css.md).
+A one-page synthesis across the topics. Details are in [topics/](topics/), the [CSS topic](topics/css-digital-age.md) and the [Week 1 readings](../readings/week-01-intro-to-css.md).
 
 ## Across the series
 
@@ -22,3 +22,12 @@ A one-page synthesis across the topics. Details are in [topics/](topics/) and th
 13. **Models must not be circular.** A model built to produce a result proves nothing; calibrate against real benchmarks and let outcomes emerge.
 14. **Ethics and access are part of the method.** Privacy as contextual integrity; re-identification risk; companies' control of data (Lazer, Salganik).
 15. **Measure distribution as well as efficiency.** An outcome can be efficient and very unequal; decide in advance which welfare measures count (surplus, Gini, satisfaction).
+
+## From the course readings
+
+16. **The data revolution is measurable.** Digital storage overtook analog around 2002 and was about 94% of the total by 2007. Computing capacity grew fastest, at about 58% a year (Hilbert & López).
+17. **The second data revolution echoes the first.** The early-19th-century flood of statistics led to Quetelet, statistical fatalism and Durkheim. Digital traces bring back the same questions about prediction and freedom, now down to the individual.
+18. **Prediction can fail silently.** Google Flu Trends worked until search behaviour and Google's algorithm drifted. A forecast without a mechanism doesn't warn you when it stops working.
+19. **Social influence breaks independence.** In MusicLab, seeing others' choices made success more unequal and less predictable. That is the same condition the Condorcet jury theorem and the wisdom of crowds depend on.
+20. **Bad incentives produce false findings.** Publication bias, p-hacking and lack of replication (John Oliver) get worse with big data, where spurious significance is cheap. The remedies are pre-registration, replication, open data and models that state in advance what would show them wrong (Popper).
+21. **Research ethics combines Kant and consequences.** Respect for persons is Kantian, and beneficence is consequentialist. Salganik argues researchers need both, and must decide under uncertainty.

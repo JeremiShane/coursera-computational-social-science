@@ -63,3 +63,29 @@ Alphabetical. Each entry names the thinker and links to the notes where it comes
 | Value pluralism | Berlin | Genuine values can conflict without a single ranking | [pluralism](topics/pluralism-exit-democracy.md) |
 | Wille vs. Willkür | Kant | Practical reason (source of law) vs. the power of choice | [Kant](topics/kant-free-will.md) |
 | Zero-intelligence traders | Gode & Sunder | Random traders still reach near-efficient prices in a double auction | [Smith](topics/adam-smith-invisible-hand.md) |
+
+## Course concepts (Week 1)
+
+| Concept | Source | Meaning | Notes |
+|---|---|---|---|
+| Algorithmic confounding | Salganik | Platform design (e.g., friend suggestions) shapes the behaviour the data record | [CSS](topics/css-digital-age.md) |
+| Amplified asking | Salganik; Blumenstock | Using machine learning to extend a small survey to a large population via digital traces | [Week 1](../readings/week-01-intro-to-css.md) |
+| Computational communication science | Hilbert et al. | Communication research driven by digital data, ML, networks and simulation | [Week 1](../readings/week-01-intro-to-css.md) |
+| Drift | Salganik | Changes over time in a data source's population, behaviour or system | [CSS](topics/css-digital-age.md) |
+| End of theory | Anderson (2008) | Claim that enough data makes models and theory unnecessary; rejected by Hilbert et al. | [CSS](topics/css-digital-age.md) |
+| Enriched asking | Salganik | Linking survey answers to digital records about the same people | [Week 1](../readings/week-01-intro-to-css.md) |
+| Mass collaboration | Salganik | Human computation, open calls and distributed data collection | [Week 1](../readings/week-01-intro-to-css.md) |
+| MRP | Gelman et al.; Wang et al. | Multilevel regression and poststratification: adjusting non-probability samples to the population | [Week 1](../readings/week-01-intro-to-css.md) |
+| Nowcasting | Salganik | Estimating the present (e.g., flu levels) from real-time data | [Week 1](../readings/week-01-intro-to-css.md) |
+| Optimally compressed bits | Hilbert & López | Common unit for comparing information across technologies | [Week 1](../readings/week-01-intro-to-css.md) |
+| p-hacking | — | Trying analyses until a result becomes statistically significant | [Week 1](../readings/week-01-intro-to-css.md) |
+| Pre-registration | — | Publicly stating hypotheses and analyses before seeing the data | [CSS](topics/css-digital-age.md) |
+| Publication bias | — | Journals favour novel, positive results, so the record overstates effects | [Week 1](../readings/week-01-intro-to-css.md) |
+| Readymades vs. custommades | Salganik | See main table | [Week 1](../readings/week-01-intro-to-css.md) |
+| Re-identification | Narayanan & Shmatikov; Lazer | Recovering identities from "anonymised" data by linking it with other sources | [CSS](topics/css-digital-age.md) |
+| Replication crisis | Ioannidis; Open Science Collaboration | Many published findings fail to replicate | [CSS](topics/css-digital-age.md) |
+| Respect for persons, beneficence, justice | Belmont Report; Salganik | Core research-ethics principles; Salganik adds respect for law and public interest | [CSS](topics/css-digital-age.md) |
+| Social influence (MusicLab) | Salganik, Dodds & Watts | Seeing others' choices increases inequality and unpredictability of success | [CSS](topics/css-digital-age.md) |
+| Ten characteristics of big data | Salganik | Big, always-on, nonreactive; incomplete, inaccessible, nonrepresentative, drifting, algorithmically confounded, dirty, sensitive | [Week 1](../readings/week-01-intro-to-css.md) |
+| Total survey error | Groves et al.; Salganik | Survey error split into representation and measurement errors | [Week 1](../readings/week-01-intro-to-css.md) |
+| Zero variable cost data | Salganik | Digital experiments where each extra participant costs almost nothing | [Week 1](../readings/week-01-intro-to-css.md) |

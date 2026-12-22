@@ -36,3 +36,8 @@ Questions to keep working on, roughly in the order they came up. Each links to t
 
 19. When big data is nonrepresentative, drifting and algorithmically confounded, what can it still tell us, and what must we combine it with? ([Week 1](../readings/week-01-intro-to-css.md))
 20. How do we keep academic CSS from becoming the poor relation of private CSS inside platforms, given that companies control the data?
+21. Does predicting individuals from digital traces (e.g., wealth from phone records) raise the same free-will worry as Quetelet's aggregate tables, or a new one? ([CSS topic](topics/css-digital-age.md))
+22. If platforms shape the behaviour they record (algorithmic confounding), are platform data observations of human nature or of the platform? Compare Douglas on suicide statistics.
+23. Is "the end of theory" possible, or does every dataset already embed theory in what it records and how it classifies?
+24. When respect for persons (Kantian) and beneficence (consequentialist) conflict, as in the Emotional Contagion study, which should win, and who decides?
+25. Social influence made MusicLab outcomes less predictable. Does that mean collective outcomes in connected societies are inherently less predictable than Durkheim's stable rates suggest?
