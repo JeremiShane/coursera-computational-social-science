@@ -59,6 +59,30 @@ Free, public resources. Book-length modern works without free editions are in th
 - Hilbert et al. (2019), [Computational Communication Science](https://ijoc.org/index.php/ijoc/article/view/10675)
 - Hilbert & López (2011), [The World's Technological Capacity…](http://www.martinhilbert.net/WorldInfoCapacity.html)
 - John Oliver (2016), [Scientific Studies](https://www.youtube.com/watch?v=0Rnq1NpHdmw)
+- Salganik, [TEDx talk](https://www.youtube.com/watch?v=2pj95xXHN2g)
+- Hilbert & López (2011), [*Science* article](https://doi.org/10.1126/science.1200970)
+
+## Computational social science: papers and cases
+
+- Lazer et al. (2020), [Computational social science: Obstacles and opportunities](https://doi.org/10.1126/science.aaz8170) (*Science*; follow-up to the 2009 manifesto)
+- Lazer, Kennedy, King & Vespignani (2014), [The Parable of Google Flu: Traps in Big Data Analysis](https://doi.org/10.1126/science.1248506)
+- Salganik, Dodds & Watts (2006), [Experimental Study of Inequality and Unpredictability in an Artificial Cultural Market](https://doi.org/10.1126/science.1121066) (MusicLab)
+- Blumenstock, Cadamuro & On (2015), [Predicting poverty and wealth from mobile phone metadata](https://doi.org/10.1126/science.aac4420)
+- Wang, Rothschild, Goel & Gelman (2015), [Forecasting elections with non-representative polls](https://doi.org/10.1016/j.ijforecast.2014.06.001) (Xbox poll)
+- Kramer, Guillory & Hancock (2014), [Experimental evidence of massive-scale emotional contagion through social networks](https://doi.org/10.1073/pnas.1320040111)
+- Narayanan & Shmatikov (2008), [Robust De-anonymization of Large Sparse Datasets](https://arxiv.org/abs/cs/0610105) (Netflix Prize)
+- Anderson (2008), [The End of Theory](https://www.wired.com/2008/06/pb-theory/) (*Wired*)
+- [The Belmont Report](https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/index.html) (US research-ethics principles)
+
+## Replication and research quality
+
+- Ioannidis (2005), [Why Most Published Research Findings Are False](https://doi.org/10.1371/journal.pmed.0020124) (*PLoS Medicine*, open access)
+- Open Science Collaboration (2015), [Estimating the reproducibility of psychological science](https://doi.org/10.1126/science.aac4716)
+- [OSF Registries](https://osf.io/registries): pre-registration
+
+## Mass collaboration projects
+
+- [Zooniverse](https://www.zooniverse.org/) (home of Galaxy Zoo) · [Foldit](https://fold.it/) · [eBird](https://ebird.org/)
 
 ## Papers
 

@@ -87,3 +87,20 @@ Who's who across the notes, grouped roughly by role. Works are listed in the [re
 | David Lazer et al. | "Life in the Network" (2009): founding manifesto of CSS |
 | Martin Hilbert | Computational communication science; the world's information capacity (with Priscila López) |
 | John Oliver | *Scientific Studies* segment on publication bias and p-hacking |
+| Alex Pentland, Lada Adamic, Sinan Aral, Albert-László Barabási, Nicholas Christakis, James Fowler, Marshall Van Alstyne and others | Co-authors of Lazer et al. (2009); network science, sociometers, social contagion |
+| Priscila López | Co-author of the world information capacity study |
+| Joshua Blumenstock, Noshir Contractor, Jana Diesner, Seth Frey, Jonathan Zhu and others | Co-authors of Hilbert et al. (2019) |
+
+## Cases and critics from the readings
+
+| Person | Contribution |
+|---|---|
+| Peter Dodds & Duncan Watts | MusicLab with Salganik (2006): social influence and unpredictability |
+| Joshua Blumenstock | Predicting poverty and wealth from mobile phone data in Rwanda (2015) |
+| Wei Wang, David Rothschild, Sharad Goel, Andrew Gelman | Forecasting elections from a non-representative Xbox poll with MRP (2015) |
+| Jeremy Ginsberg et al.; David Lazer et al. | Google Flu Trends (2009) and its failure (2014) |
+| Adam Kramer, Jamie Guillory, Jeffrey Hancock | Facebook Emotional Contagion experiment (2014) |
+| Helen Nissenbaum | Privacy as contextual integrity |
+| Arvind Narayanan & Vitaly Shmatikov | Re-identifying the Netflix Prize data (2008) |
+| John Ioannidis | "Why Most Published Research Findings Are False" (2005) |
+| Chris Anderson | "The End of Theory" (*Wired*, 2008) |

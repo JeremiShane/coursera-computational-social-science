@@ -132,3 +132,14 @@ Free editions and reference entries are in [links](links.md). Who's who is in [p
 - Mark Granovetter, "Threshold Models of Collective Behavior" (*American Journal of Sociology*, 1978).
 - Duncan Watts, "A simple model of global cascades on random networks" (*PNAS*, 2002).
 - Marten Scheffer et al., "Early-warning signals for critical transitions" (*Nature*, 2009).
+
+## N. Computational social science foundations
+
+- Matthew Salganik, *Bit by Bit: Social Research in the Digital Age* (2017); [free online](https://www.bitbybitbook.com/en/1st-ed/preface/).
+- Lazer et al., "Life in the Network: The Coming Age of Computational Social Science" (*Science*, 2009), and "Computational Social Science: Obstacles and Opportunities" (*Science*, 2020).
+- Hilbert et al., "Computational Communication Science: A Methodological Catalyzer for a Maturing Discipline" (*IJoC*, 2019).
+- Hilbert & López, "The World's Technological Capacity to Store, Communicate, and Compute Information" (*Science*, 2011).
+- Lazer et al., "The Parable of Google Flu: Traps in Big Data Analysis" (*Science*, 2014).
+- Salganik, Dodds & Watts, "Experimental Study of Inequality and Unpredictability in an Artificial Cultural Market" (*Science*, 2006).
+- Helen Nissenbaum, *Privacy in Context* (2010): contextual integrity.
+- John Ioannidis, "Why Most Published Research Findings Are False" (*PLoS Medicine*, 2005).

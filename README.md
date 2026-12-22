@@ -1,6 +1,6 @@
 # Computational Social Science (Coursera)
 
-Notes, reading summaries, project ideas and code from studying **computational social science**. The notes connect the course to philosophy and social theory: Kant, Rousseau, Adam Smith, Durkheim and Marx, and what they say about free will, social regularity, emergent order and tipping points.
+Notes, reading summaries, project ideas and code from studying **computational social science**. The notes connect the course to philosophy and social theory: Kant, Rousseau, Adam Smith, Durkheim and Marx, and what they say about free will, social regularity, emergent order and tipping points. They also connect these thinkers to the field's founding readings on digital data, ethics and replication.
 
 **The thread through everything:** how individual freedom relates to social regularity, and when uncoordinated individual choices add up to good or bad collective outcomes.
 
@@ -40,6 +40,7 @@ Notes, reading summaries, project ideas and code from studying **computational s
 | [Durkheim on predicting suicide rates](notes/topics/durkheim-suicide-rates.md) | Social facts, integration and regulation, statistical fatalism, ecological fallacy |
 | [Adam Smith and the invisible hand](notes/topics/adam-smith-invisible-hand.md) | Three uses of the phrase, impartial spectator, good hand vs. bad hand |
 | [Rousseau](notes/topics/rousseau-social-contract.md) | General will, *amour-propre*, Condorcet jury theorem |
+| [Computational social science in the digital age](notes/topics/css-digital-age.md) | Readymades vs. custommades, ten characteristics of big data, the world's information capacity, obstacles and ethics, replication; links to Quetelet, Durkheim, Condorcet and Popper |
 | [Marx and Engels: quantity into quality](notes/topics/marx-quantity-into-quality.md) | Three laws of dialectics, dialectics vs. "metaphysics", Hegel's nodal line, minimum size of capital, threshold models |
 
 ## Course readings

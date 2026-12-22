@@ -1,6 +1,6 @@
 # Week 1 – Introduction to Computational Social Science
 
-Summaries of key ideas from the first module's readings, followed by themes that run across them.
+Summaries of key ideas from the first module's readings, followed by themes that run across them. For how these ideas connect to the philosophy notes (Quetelet, Durkheim, Kant, Condorcet, Popper), see [Computational social science in the digital age](../notes/topics/css-digital-age.md).
 
 **Readings**
 
