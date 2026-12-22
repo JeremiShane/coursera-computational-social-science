@@ -1,0 +1,27 @@
+# Open questions and discussion points
+
+Questions to keep working on, roughly in the order they came up. Each links to the notes where it arose.
+
+## Morality, agreement and reform
+
+1. What makes a reform an *improvement* rather than just a *change*? What minimal standard does fallibilism still rely on? ([pluralism](topics/pluralism-exit-democracy.md))
+2. If moral rightness is set by agreement, how do we explain dissenters who were right before they won (e.g., abolitionists)? Does "agreement" have to mean *fair, inclusive, uncoerced* agreement?
+3. Is there a standard of the common good that is more than majority preference (Rousseau's general will vs. the will of all)? Who gets to say what it is without sliding into "forced to be free"? Can pluralism and the general will coexist? ([Rousseau](topics/rousseau-social-contract.md))
+
+## Pluralism, exit and intervention
+
+4. What does a network-of-fit model owe people who **can't exit** (children, the poor, the persecuted)? Which minimal universal rules (right to leave, freedom from torture) are needed?
+5. How did people end up in a society that doesn't treat them as equals (conquest, birth, migration, changing borders), and does that change what's owed to them?
+6. **When may one society weaken, damage or destroy another it considers harmful?** (Just war theory, humanitarian intervention, Responsibility to Protect.)
+7. When does voice beat exit, and how does the extremity of the wrong shift the answer?
+8. Does sorting into like-minded communities produce unintended segregation and echo chambers (Schelling), weakening the cross-group learning that fallibilism needs?
+
+## Aggregates, emergence and free will
+
+9. If aggregate behaviour is predictable but individual acts are not (Durkheim), does that threaten free will, or does it show that freedom and statistical law work at different levels? ([Durkheim](topics/durkheim-suicide-rates.md))
+10. Under what institutional conditions do decentralized, self-interested choices add up to good outcomes (Smith's invisible hand), and when do they add up to bad ones (commons, segregation, collusion)? ([Smith](topics/adam-smith-invisible-hand.md))
+
+## From the course readings
+
+11. When big data is nonrepresentative, drifting and algorithmically confounded, what can it still tell us, and what must we combine it with? ([Week 1](../readings/week-01-intro-to-css.md))
+12. How do we keep academic CSS from becoming the poor relation of private CSS inside platforms, given that companies control the data?
