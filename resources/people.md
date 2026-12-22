@@ -91,6 +91,15 @@ Who's who across the notes, grouped roughly by role. Works are listed in the [re
 | Priscila López | Co-author of the world information capacity study |
 | Joshua Blumenstock, Noshir Contractor, Jana Diesner, Seth Frey, Jonathan Zhu and others | Co-authors of Hilbert et al. (2019) |
 
+## Labs and tools
+
+| Person / organization | Contribution |
+|---|---|
+| Martin Hilbert | Course lab on web scraping YouTube; TEDxUCL talk "Big Data requires Big Visions for Big Change" (2014) |
+| webscraper.io | Web Scraper browser extension used in the lab (sitemaps, selectors, AI Wizard and Advanced builder) |
+| National Geographic; Stories / Six-min Story Archive; Seeker | Channels scraped in the lab; the Stories channel's videos are posted by Seeker |
+| The Young Turks; Democracy Now! | Channels used as examples in the course's scraping guides |
+
 ## Cases and critics from the readings
 
 | Person | Contribution |

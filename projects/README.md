@@ -6,6 +6,7 @@
 | [Durkheim's stable rates](durkheim-stable-rates.md) | How do unpredictable individual events plus social structure produce stable, group-specific rates? | Agent-based model, aggregate data validation |
 | [Good hand, bad hand](good-hand-bad-hand.md) | When do self-interested choices add up to good outcomes, and when to bad ones? Same agents, different rules | Agent-based model across market, commons and sorting settings |
 | [Rousseau meets Condorcet](rousseau-meets-condorcet.md) | How much loss of voter independence (factions, echo chambers) can majority voting tolerate before it stops tracking the common good? Does deliberation help or hurt? | Agent-based / network simulation checked against analytic jury theorems |
+| [YouTube recommendation networks](youtube-recommendation-networks.md) | Do recommendations build echo chambers or connect channels across topics, and how stable is the network over time and location? | Web scraping, YouTube Data API, network analysis, repeated snapshots |
 | [Quantity into quality](quantity-into-quality-tipping-points.md) | Can the point where gradual change becomes a qualitative jump be predicted in advance? A Popper test of the dialectical law | Threshold ABM on networks, early-warning signals, toy economy |
 
 ## Smaller modelling ideas
