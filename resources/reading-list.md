@@ -117,3 +117,16 @@ Free editions and reference entries are in [links](links.md). Who's who is in [p
 - Druckman, "How to Study Democratic Backsliding" (IPR working paper, 2023).
 - Graham & Svolik (2020) on voters trading democracy for partisanship.
 - Recent work questioning the causal direction (UChicago Data Science Institute).
+
+## M. Marx, Engels and dialectics
+
+- G.W.F. Hegel, *Science of Logic* (1812–16), Doctrine of Being, "Measure" (the nodal line of measure); shorter version in the *Encyclopaedia Logic*, §§107–111.
+- Karl Marx, *Capital*, Vol. 1 (1867), ch. 11, "Rate and Mass of Surplus-Value" (ch. 9 in German editions): the minimum size of capital.
+- Marx, letter to Engels, 22 June 1867: names ch. 11 as his application of Hegel's law.
+- Friedrich Engels, *Anti-Dühring* (1878), Part I, chs. 12–13 (quantity and quality; negation of the negation).
+- Engels, *Dialectics of Nature* (written 1873–83, published 1925), ch. 2: the three laws.
+- Georg Lukács, *History and Class Consciousness* (1923): dialectics limited to society and history.
+- Karl Popper, "What Is Dialectic?" (*Mind*, 1940), reprinted in *Conjectures and Refutations* (1963).
+- Mark Granovetter, "Threshold Models of Collective Behavior" (*American Journal of Sociology*, 1978).
+- Duncan Watts, "A simple model of global cascades on random networks" (*PNAS*, 2002).
+- Marten Scheffer et al., "Early-warning signals for critical transitions" (*Nature*, 2009).

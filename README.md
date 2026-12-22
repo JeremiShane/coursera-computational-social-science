@@ -1,6 +1,6 @@
 # Computational Social Science (Coursera)
 
-Notes, reading summaries, project ideas and code from studying **computational social science**. The notes connect the course to philosophy and social theory: Kant, Rousseau, Adam Smith and Durkheim, and what they say about free will, social regularity and emergent order.
+Notes, reading summaries, project ideas and code from studying **computational social science**. The notes connect the course to philosophy and social theory: Kant, Rousseau, Adam Smith, Durkheim and Marx, and what they say about free will, social regularity, emergent order and tipping points.
 
 **The thread through everything:** how individual freedom relates to social regularity, and when uncoordinated individual choices add up to good or bad collective outcomes.
 
@@ -40,6 +40,7 @@ Notes, reading summaries, project ideas and code from studying **computational s
 | [Durkheim on predicting suicide rates](notes/topics/durkheim-suicide-rates.md) | Social facts, integration and regulation, statistical fatalism, ecological fallacy |
 | [Adam Smith and the invisible hand](notes/topics/adam-smith-invisible-hand.md) | Three uses of the phrase, impartial spectator, good hand vs. bad hand |
 | [Rousseau](notes/topics/rousseau-social-contract.md) | General will, *amour-propre*, Condorcet jury theorem |
+| [Marx and Engels: quantity into quality](notes/topics/marx-quantity-into-quality.md) | Three laws of dialectics, dialectics vs. "metaphysics", Hegel's nodal line, minimum size of capital, threshold models |
 
 ## Course readings
 
@@ -50,6 +51,8 @@ Notes, reading summaries, project ideas and code from studying **computational s
 - [Pluralism and democracy: which comes first?](projects/pluralism-and-democracy.md)
 - [Durkheim's stable rates: an agent-based model](projects/durkheim-stable-rates.md)
 - [Good hand, bad hand: same agents, different rules](projects/good-hand-bad-hand.md)
+- [Rousseau meets Condorcet](projects/rousseau-meets-condorcet.md)
+- [Quantity into quality: can we see the tipping point coming?](projects/quantity-into-quality-tipping-points.md)
 - [Smaller modelling ideas](projects/README.md#smaller-modelling-ideas)
 
 ## Resources

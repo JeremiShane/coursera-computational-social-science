@@ -10,13 +10,14 @@ A one-page synthesis across the topics. Details are in [topics/](topics/) and th
 4. **The self is socially formed.** Smith's impartial spectator, Rousseau's *amour-propre* and Durkheim's integration all locate the individual inside social relations. This favours dialogical over monological moral reasoning.
 5. **Fallibilism needs a floor.** Revisable rules still need some minimal standard (fair, inclusive, uncoerced agreement; a right to leave; freedom from torture) to tell improvement from change.
 6. **Independence matters for collective judgment.** The Condorcet jury theorem makes Rousseau's distrust of factions testable, and links it to modern work on crowds, diversity and echo chambers.
-7. **Classic texts are often misread.** "Invisible hand = markets always work" is a 20th-century gloss; Smith used the phrase three times, with caveats.
+7. **Gradual change can produce a change in kind.** Hegel's nodal line, Engels's quantity-into-quality law and Marx's minimum size of capital are early versions of threshold and tipping-point models (Granovetter, Schelling, Centola). As a slogan the law is hard to falsify; as a model with a stated threshold, it can fail, which answers Popper.
+8. **Classic texts are often misread.** "Invisible hand = markets always work" is a 20th-century gloss; Smith used the phrase three times, with caveats. Likewise, Engels's "metaphysical" means static, non-dialectical thinking, not the reverse.
 
 ## Methods
 
-8. **Forecasting isn't explaining.** Stable aggregates can come from the law of large numbers alone. Evidence for a theory comes from group differences and responses to shocks.
-9. **Beware the ecological fallacy.** Group-level correlations don't prove individual-level relationships.
-10. **Data are social products.** How a society classifies and records something (Durkheim's suicide statistics, platform data) shapes what you can find.
-11. **Big data ≠ good data.** It is big, always-on and nonreactive, but also incomplete, nonrepresentative, drifting and algorithmically confounded (Salganik). Combine readymade and custommade data.
-12. **Models must not be circular.** A model built to produce a result proves nothing; calibrate against real benchmarks and let outcomes emerge.
-13. **Ethics and access are part of the method.** Privacy as contextual integrity; re-identification risk; companies' control of data (Lazer, Salganik).
+9. **Forecasting isn't explaining.** Stable aggregates can come from the law of large numbers alone. Evidence for a theory comes from group differences and responses to shocks.
+10. **Beware the ecological fallacy.** Group-level correlations don't prove individual-level relationships.
+11. **Data are social products.** How a society classifies and records something (Durkheim's suicide statistics, platform data) shapes what you can find.
+12. **Big data ≠ good data.** It is big, always-on and nonreactive, but also incomplete, nonrepresentative, drifting and algorithmically confounded (Salganik). Combine readymade and custommade data.
+13. **Models must not be circular.** A model built to produce a result proves nothing; calibrate against real benchmarks and let outcomes emerge.
+14. **Ethics and access are part of the method.** Privacy as contextual integrity; re-identification risk; companies' control of data (Lazer, Salganik).
