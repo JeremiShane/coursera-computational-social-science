@@ -62,6 +62,18 @@ Free, public resources. Book-length modern works without free editions are in th
 - Salganik, [TEDx talk](https://www.youtube.com/watch?v=2pj95xXHN2g)
 - Hilbert & López (2011), [*Science* article](https://doi.org/10.1126/science.1200970)
 
+## Additional readings: machine learning on people, insects and AI
+
+- IBM, [The Science Behind the Service](https://cloud.ibm.com/docs/services/personality-insights?topic=personality-insights-science#science) (Personality Insights; service discontinued Dec 2021, page may not load)
+- [IBM Watson SDK note on the discontinuation](https://watson-developer-cloud.github.io/node-sdk/master/classes/personalityinsightsv3.html)
+- Nightingale (2016), [Big data for little creatures](https://medicalxpress.com/news/2016-10-big-creatures.html) ([PDF copy](https://medicalxpress.com/news/2016-10-big-creatures.pdf))
+- [*Do You Trust This Computer?*](http://doyoutrustthiscomputer.org/) (official site) · [Wikipedia](https://en.wikipedia.org/wiki/Do_You_Trust_This_Computer%3F)
+- Schwartz et al. (2013), [Personality, Gender, and Age in the Language of Social Media: The Open-Vocabulary Approach](https://doi.org/10.1371/journal.pone.0073791) (*PLoS ONE*, open access)
+- Kosinski, Stillwell & Graepel (2013), [Private traits and attributes are predictable from digital records of human behavior](https://doi.org/10.1073/pnas.1218772110) (*PNAS*, open access)
+- Arnoux et al. (2017), [25 Tweets to Know You: A New Model to Predict Personality with Social Media](https://arxiv.org/abs/1704.05513) (IBM researchers; GloVe word embeddings)
+- Høye et al. (2021), [Deep learning and computer vision will transform entomology](https://doi.org/10.1073/pnas.2002545117) (*PNAS*)
+- [GloVe word embeddings](https://nlp.stanford.edu/projects/glove/) (Stanford NLP)
+
 ## Computational social science: papers and cases
 
 - Lazer et al. (2020), [Computational social science: Obstacles and opportunities](https://doi.org/10.1126/science.aaz8170) (*Science*; follow-up to the 2009 manifesto)

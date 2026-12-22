@@ -39,3 +39,11 @@ A one-page synthesis across the topics. Details are in [topics/](topics/), the [
 24. **Every scrape is a dated snapshot.** Recommendations change within seconds, and scrapers break when platforms redesign. Date the data and keep the setup reproducible ([scraper guide](../code/data-collection/youtube-web-scraper.md)).
 25. **Structure decides what pairs with what.** A dataset's rows come from how selectors are nested: group fields inside a container, or titles and links won't line up.
 26. **APIs and pages hold different data.** The official API is stable but narrower (no recommendations); scraping reaches what users see but breaks easily. That gap is Lazer's power asymmetry in practice.
+
+## From the additional readings (machine learning on people)
+
+27. **Predicting people from text works, weakly.** Personality-from-language models reach correlations around 0.3 with questionnaires (about 10% of variance). That is useful for groups and unreliable for individuals, even when the output looks precise.
+28. **What you classify sets the ceiling.** Insect species from wingbeats: up to 99.9%. Human personality from words: r ≈ 0.33. People react to measurement and give their words meaning, and insects don't. Social data are harder in kind, not just in amount.
+29. **Open vocabularies beat fixed dictionaries.** Data-driven features (word embeddings, Schwartz et al. 2013) predict better than hand-built word categories (LIWC), but are harder to interpret. Accuracy is traded for explanation.
+30. **Prediction is power.** Personality targeting (Kosinski; Cambridge Analytica) shows that the risk of prediction is less about free will than about who holds the model and uses it to steer people.
+31. **Closed models can't be replicated.** IBM's service was proprietary, then discontinued. Science built on a commercial black box can't meet Popper's or the replication movement's standards.

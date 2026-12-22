@@ -50,3 +50,11 @@ Questions to keep working on, roughly in the order they came up. Each links to t
 29. When a platform's terms restrict scraping but its API leaves out the data that matters (recommendations), what is the researcher's obligation, and who should decide?
 30. When videos are reposted under another channel (Stories/Seeker), what is the unit of analysis: the video, the channel that posts it, or the one that made it?
 31. Should researchers study the algorithm by simulating users (sock-puppet profiles), and does that differ ethically from studying real users' traces?
+
+## Machine learning on people (additional readings)
+
+32. If an algorithm predicts your personality from your words with r ≈ 0.33, what is it actually describing: you, or people who write like you? Is that Quetelet's average man in a new form? ([additional readings](../readings/additional-ml-personality-insects-ai.md))
+33. Is targeting people by predicted personality a violation of autonomy (Kant), even if no lie is told? Where is the line between persuasion and manipulation?
+34. Does more accurate prediction of individual behaviour threaten free will, or only privacy and power? ([Kant](topics/kant-free-will.md))
+35. Insects can't consent and don't react to being measured. Which of CSS's methodological problems come from studying beings who *can* (reactivity, consent, meaning), and which would remain anyway?
+36. Is the documentary's superintelligence worry a version of the bad hand (optimisation no one controls), and do Ostrom-style institutions have anything to say about governing it?
